@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route} from 'react-router-dom'
 import Main from "./page/Main"
 import Calc from "./page/Calc"
 import Com11 from "./page/Com11"
+import Student from "./page/StudentInfo"
 import './App.css'
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
             <Route path={"/"} element={<Main/>}></Route>
             <Route path={"/Calc"} element={<Calc />}></Route>
             <Route path={"/Com11"} element={<Com11 />}></Route>
+            <Route path={"/Student"} element={<Student/>}></Route>
           </Routes>
         </BrowserRouter>
       </header>
