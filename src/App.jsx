@@ -1,0 +1,24 @@
+import { BrowserRouter, Routes, Route} from 'react-router-dom'
+import Main from "./page/Main"
+import Calc from "./page/Calc"
+import Com11 from "./page/Com11"
+import './App.css'
+
+function App() {
+
+  return (
+    <div className='App'>
+      <header className='App-header'>
+        <BrowserRouter>
+          <Routes>
+            <Route path={"/"} element={<Main/>}></Route>
+            <Route path={"/Calc"} element={<Calc />}></Route>
+            <Route path={"/Com11"} element={<Com11 />}></Route>
+          </Routes>
+        </BrowserRouter>
+      </header>
+    </div>
+  )
+}
+
+export default App

@@ -1,0 +1,14 @@
+.com11-body {
+    width: 100vw;
+    border: 3px solid red;
+    background-color: white;
+    color: black;
+    height: 100vh;
+}
+
+.com11-body.dark {
+    width: 100vw;
+    border: 3px solid red;
+    background-color: black;
+    color: white;
+}
