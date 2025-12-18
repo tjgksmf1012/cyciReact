@@ -3,6 +3,7 @@ import Main from "./page/Main"
 import Calc from "./page/Calc"
 import Com11 from "./page/Com11"
 import Student from "./page/StudentInfo"
+import Props건내주기 from "./page/7일차_comp/자식건내주기"
 import './App.css'
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
             <Route path={"/Calc"} element={<Calc />}></Route>
             <Route path={"/Com11"} element={<Com11 />}></Route>
             <Route path={"/Student"} element={<Student/>}></Route>
+            <Route path={"/Props건내주기"} element={<Props건내주기/>}></Route>
           </Routes>
         </BrowserRouter>
       </header>
